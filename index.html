@@ -1,21 +1,52 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-    <title>Main</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello! This is my page. Here I post newsabout my favorite artist - Egor Kreed </title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello! This is my page, here I post new about my favorite artist - Egor Kreed </h1>
-    <p>
-        Main | 
-        <a href="pages/gallery.html">My Photos</a> | 
-        <a href="pages/contact.html">Contacts </a>
-    </p>
-    <hr>
 
-    <h2>about me</h2>
-    <img src="photo/avatar.jpg" alt="My Photo" width="300">
+    <div id="main-container">
+        
+        <header class="profile-header">
+            <img src="https://via.placeholder.com/150" alt="profile photo" class="avatar">
+            <h1 id="my-name">Maksym</h1>
+            <p class="subtitle">Student </p>
+        </header>
 
-    <p>My name is Maksym. I study as a QA Engineer.</p>
-    <p>My favorite artist: Egor Kreed </p>
+        <main>
+            <section id="about-me" class="content-block">
+                <h2> About me</h2>
+                <p>
+                    My name is Maksym. I study as a QA Engineer. My favorite artist: Egor Kreed 
+                </p>
+            </section>
+
+            <section id="skills" class="content-block">
+                <h2>My skills</h2>
+                <ul class="skills-list">
+                    <li class="skill-item">Manual QA</li>
+                    <li class="skill-item">HTML & CSS</li>
+                    <li class="skill-item">SQL</li>
+                    <li class="skill-item">Jira</li>
+                    <li class="skill-item">GitHub</li>
+                </ul>
+            </section>
+
+            <section id="contacts" class="content-block">
+                <h2>Contacts</h2>
+                <p>how you can contact me</p>
+                <a href="mailto:friend@example.com" class="contact-btn">deadlightangel@gmail.com</a>   
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 the best egor kreed's fan page</p>
+        </footer>
+
+    </div>
+
 </body>
-</html> 
+</html>
