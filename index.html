@@ -1,51 +1,38 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello! This is my page. Here I post newsabout my favorite artist - Egor Kreed </title>
+    <title>Main</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div id="main-container">
+    <div id="navbar">
+        <p>
+            <a href="#" class="nav-link active">Main</a> | 
+            <a href="pages/gallery.html" class="nav-link">Kreed's photos</a> | 
+            <a href="pages/contact.html" class="nav-link">Contact</a>
+        </p>
+    </div>
+    <hr>
+
+    <div class="container">
+        <h1 id="main-title">Egor Kreed's the artist with the most strems on music platforms.</h1>
         
-        <header class="profile-header">
-            <img src="https://via.placeholder.com/150" alt="profile photo" class="avatar">
-            <h1 id="my-name">Maksym</h1>
-            <p class="subtitle">Student </p>
-        </header>
+        <h2 class="section-title">about me</h2>
+        
+        <img src="avatar.jpg" alt="Kreed's photo" class="profile-photo"> 
+        
+        <div class="info-text">
+            <p>My name is <b>Maksym</b>. I am studying as a QA Engineer.</p>
+            <p>My favorite artist is Egor Kreed, and this site is made all about him.</p>
+        </div>
 
-        <main>
-            <section id="about-me" class="content-block">
-                <h2> About me</h2>
-                <p>
-                    My name is Maksym. I study as a QA Engineer. My favorite artist: Egor Kreed 
-                </p>
-            </section>
-
-            <section id="skills" class="content-block">
-                <h2>My skills</h2>
-                <ul class="skills-list">
-                    <li class="skill-item">Manual QA</li>
-                    <li class="skill-item">HTML & CSS</li>
-                    <li class="skill-item">SQL</li>
-                    <li class="skill-item">Jira</li>
-                    <li class="skill-item">GitHub</li>
-                </ul>
-            </section>
-
-            <section id="contacts" class="content-block">
-                <h2>Contacts</h2>
-                <p>how you can contact me</p>
-                <a href="mailto:friend@example.com" class="contact-btn">deadlightangel@gmail.com</a>   
-            </section>
-        </main>
-
-        <footer>
-            <p>© 2026 the best egor kreed's fan page</p>
-        </footer>
-
+        <h3 class="section-title">My interests</h3>
+        <ul id="hobby-list">
+            <li>Music-production</li>
+            <li>Songwriting</li>
+            <li>Sports</li>
+        </ul>
     </div>
 
 </body>

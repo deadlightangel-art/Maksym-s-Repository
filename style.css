@@ -1,78 +1,96 @@
 body {
-    background-color: #222831;
-    color: #eeeeee;
-    font-family: 'Arial', sans-serif;
+    font-family: 'Verdana', sans-serif;
+    background-color: #f0f2f5;
     margin: 0;
-    padding: 20px;
+    padding: 0;
+    color: #333;
 }
 
-#main-container {
-    max-width: 600px;
-    margin: 0 auto;
-    background-color: #393e46;
+#navbar {
+    background-color: #2c3e50;
+    padding: 15px 0;
+    text-align: center;
+}
+
+#navbar p {
+    margin: 0;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #fab1a0;
+}
+
+.active {
+    border-bottom: 2px solid #fab1a0;
+}
+
+hr {
+    display: none;
+}
+
+.container {
+    max-width: 800px;
+    background-color: #ffffff;
+    margin: 30px auto;
     padding: 40px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-.avatar {
-    width: 150px;
-    height: 150px;
+#main-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    color: #e17055;
+    border-bottom: 2px solid #dfe6e9;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
     border-radius: 50%;
-    border: 4px solid #00adb5;
+    border: 5px solid #dfe6e9;
     display: block;
     margin: 0 auto 20px auto;
 }
 
-h1#my-name {
-    text-align: center;
-    color: #00adb5;
-    margin-bottom: 5px;
+.info-text {
+    background-color: #fafafa;
+    padding: 15px;
+    border-left: 4px solid #e17055;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
-.subtitle {
-    text-align: center;
-    color: #aaaaaa;
-    font-style: italic;
-    margin-top: 0;
+#hobby-list {
+    list-style-type: none;
+    padding: 0;
 }
 
-h2 {
-    border-bottom: 2px solid #00adb5;
-    padding-bottom: 10px;
-    margin-top: 30px;
-}
-
-.skills-list {
-    list-style-type: square;
-    padding-left: 20px;
-}
-
-.skill-item {
+#hobby-list li {
+    background-color: #74b9ff;
+    color: white;
+    padding: 10px 15px;
     margin-bottom: 8px;
-    font-size: 18px;
-}
-
-.contact-btn {
-    display: inline-block;
-    background-color: #00adb5;
-    color: #222831;
-    text-decoration: none;
-    padding: 10px 20px;
-    margin-right: 10px;
     border-radius: 5px;
-    font-weight: bold;
-    transition: background-color 0.3s;
-}
-
-.contact-btn:hover {
-    background-color: #eeeeee;
-    cursor: pointer;
-}
-
-footer {
-    text-align: center;
-    margin-top: 40px;
-    font-size: 12px;
-    color: #777;
+    display: inline-block;
+    margin-right: 5px;
 }
